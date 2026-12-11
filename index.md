@@ -10,7 +10,7 @@ Last updated: December 11, 2026.
 This policy covers the apps and watch faces published by Eduardo Sanabria under the name **Sanabria Apps** on Google Play and GitHub. Each app has its own page with the details that apply to it.
 
 ## 2. Summary
-Our apps **do not collect, store on our side, share, sell or transmit personal data**. They contain no ads, no analytics, no crash reporting and no third-party tracking.
+Our apps **do not collect, store on our side, share or sell personal data**. Some apps (the Traccar clients) send data only to a server that **you** configure; their pages explain exactly what. They contain no ads, no analytics, no crash reporting and no third-party tracking.
 
 ## 3. Information we collect
 None. Settings and content you create stay on your device, in the app's private storage, and are deleted when you uninstall the app. Some apps sync between your own phone and watch through Google's Wearable Data Layer, device to device.
