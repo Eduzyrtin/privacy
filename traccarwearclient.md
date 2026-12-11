@@ -14,7 +14,7 @@ Wear OS Client for Traccar is a GPS tracking client: its purpose is to send your
 |---|---|---|
 | **Precise location** (latitude, longitude, altitude, speed, bearing, accuracy, time) | The core feature: report your position for tracking | Sent only to the Traccar server URL you enter |
 | **Background location** (while the app is closed or the screen is off) | So tracking keeps working when you are not looking at the watch | Same server, only while tracking is turned on |
-| **Battery level** and motion/charging state | Sent with each position, as the Traccar protocol does | Same server |
+| **Battery level** and charging state | Sent with each position, as the Traccar protocol does | Same server |
 | **Device identifier** (a text you choose or the one suggested by the app) | So your server knows which device the positions belong to | Same server; stored on the watch |
 | **Server URL and settings** | To know where to send the data | Stored only on the watch |
 
